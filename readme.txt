@@ -66,6 +66,21 @@ Version components: `{major}.{minor}.{bugfix}[-{stage}.{level}]`
 
 <h3>Changelog / Release Notes</h3>
 
+**Version 7.4.0-dev.1 (TBD)**
+
+* **New Features**
+	* None.
+* **Improvements**
+	* None.
+* **Bugfixes**
+	* None.
+* **Developer Notes**
+	* None.
+* **Requires At Least**
+	* PHP v7.4.33.
+	* WordPress v6.0.
+	* WPSSO Core v17.0.0.
+
 **Version 7.3.0 (2025/10/13)**
 
 * **New Features**
@@ -81,28 +96,13 @@ Version components: `{major}.{minor}.{bugfix}[-{stage}.{level}]`
 	* WordPress v6.0.
 	* WPSSO Core v17.0.0.
 
-**Version 7.2.2 (2024/11/01)**
-
-* **New Features**
-	* None.
-* **Improvements**
-	* None.
-* **Bugfixes**
-	* Fixed dynamic property warnings in `SucomPluginData::data_from_json()`.
-* **Developer Notes**
-	* None.
-* **Requires At Least**
-	* PHP v7.4.33.
-	* WordPress v5.9.
-	* WPSSO Core v17.0.0.
-
 == Upgrade Notice ==
+
+= 7.4.0-dev.1 =
+
+(TBD) None.
 
 = 7.3.0 =
 
 (2025/10/13) Removed the WPSSO Schema Shortcode add-on from the SSO &gt; Plugin Add-ons page.
-
-= 7.2.2 =
-
-(2024/11/01) Fixed dynamic property warnings in `SucomPluginData::data_from_json()`.
 
