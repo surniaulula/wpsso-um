@@ -12,7 +12,7 @@ Requires Plugins: wpsso
 Requires PHP: 7.4.33
 Requires At Least: 6.0
 Tested Up To: 7.2
-Stable Tag: 7.3.0
+Stable Tag: 7.4.0
 
 Update Manager for the WPSSO Core Premium plugin.
 
@@ -66,12 +66,12 @@ Version components: `{major}.{minor}.{bugfix}[-{stage}.{level}]`
 
 <h3>Changelog / Release Notes</h3>
 
-**Version 7.4.0-rc.1 (2026/12/19)**
+**Version 7.4.0 (2026/12/20)**
 
 * **New Features**
 	* None.
 * **Improvements**
-	* Update for WPSSO Core v22.9.0-rc.1.
+	* Update for WPSSO Core v22.9.0.
 * **Bugfixes**
 	* None.
 * **Developer Notes**
@@ -98,9 +98,9 @@ Version components: `{major}.{minor}.{bugfix}[-{stage}.{level}]`
 
 == Upgrade Notice ==
 
-= 7.4.0-rc.1 =
+= 7.4.0 =
 
-(2026/12/19) Update for WPSSO Core v22.9.0-rc.1.
+(2026/12/20) Update for WPSSO Core v22.9.0.
 
 = 7.3.0 =
 
