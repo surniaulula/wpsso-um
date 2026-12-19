@@ -66,12 +66,12 @@ Version components: `{major}.{minor}.{bugfix}[-{stage}.{level}]`
 
 <h3>Changelog / Release Notes</h3>
 
-**Version 7.4.0-dev.1 (2026/12/19)**
+**Version 7.4.0-rc.1 (2026/12/19)**
 
 * **New Features**
 	* None.
 * **Improvements**
-	* Update for WPSSO Core v22.9.0-dev.1.
+	* Update for WPSSO Core v22.9.0-rc.1.
 * **Bugfixes**
 	* None.
 * **Developer Notes**
@@ -98,9 +98,9 @@ Version components: `{major}.{minor}.{bugfix}[-{stage}.{level}]`
 
 == Upgrade Notice ==
 
-= 7.4.0-dev.1 =
+= 7.4.0-rc.1 =
 
-(2026/12/19) Update for WPSSO Core v22.9.0-dev.1.
+(2026/12/19) Update for WPSSO Core v22.9.0-rc.1.
 
 = 7.3.0 =
 
