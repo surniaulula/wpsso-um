@@ -51,12 +51,6 @@ if ( ! class_exists( 'WpssoUmSubmenuUpdateManager' ) && class_exists( 'WpssoAdmi
 			return $form_button_rows;
 		}
 
-		/*
-		 * Remove the "Change to View" button from this settings page.
-		 */
-		protected function add_form_buttons_change_show_options( &$form_button_rows ) {
-		}
-
 		public function show_metabox_settings( $obj, $mb ) {
 
 			$tabs = array(
