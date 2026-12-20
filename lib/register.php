@@ -89,9 +89,9 @@ if ( ! class_exists( 'WpssoUmRegister' ) ) {
 					switch_to_blog( $blog_id );
 
 					call_user_func_array( $method, array( $args ) );
+				
+					restore_current_blog();
 				}
-
-				restore_current_blog();
 
 			} else {
 				call_user_func_array( $method, array( $args ) );
@@ -113,7 +113,7 @@ if ( ! class_exists( 'WpssoUmRegister' ) ) {
 
 		private function deactivate_plugin() {
 
-			$wpssoum =& WpssoUm::get_instance();
+			$wpssoum = WpssoUm::get_instance();
 
 			if ( is_object( $wpssoum ) ) {	// Just in case.
 
