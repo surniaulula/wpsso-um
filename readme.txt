@@ -66,12 +66,12 @@ Version components: `{major}.{minor}.{bugfix}[-{stage}.{level}]`
 
 <h3>Changelog / Release Notes</h3>
 
-**Version 7.5.0-dev.1 (TBD)**
+**Version 7.5.0-rc.1 (2026/12/21)**
 
 * **New Features**
 	* None.
 * **Improvements**
-	* None.
+	* Updated instantiation syntax for PHP 7/8+.
 * **Bugfixes**
 	* None.
 * **Developer Notes**
@@ -113,9 +113,9 @@ Version components: `{major}.{minor}.{bugfix}[-{stage}.{level}]`
 
 == Upgrade Notice ==
 
-= 7.5.0-dev.1 =
+= 7.5.0-rc.1 =
 
-(TBD) None.
+(2026/12/21) Updated instantiation syntax for PHP 7/8+.
 
 = 7.4.0 =
 
