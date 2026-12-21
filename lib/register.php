@@ -89,7 +89,7 @@ if ( ! class_exists( 'WpssoUmRegister' ) ) {
 					switch_to_blog( $blog_id );
 
 					call_user_func_array( $method, array( $args ) );
-				
+
 					restore_current_blog();
 				}
 
