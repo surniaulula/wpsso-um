@@ -17,13 +17,11 @@ if ( ! class_exists( 'WpssoUmRegister' ) ) {
 		public function __construct() {
 
 			register_activation_hook( WPSSOUM_FILEPATH, array( $this, 'network_activate' ) );
-
 			register_deactivation_hook( WPSSOUM_FILEPATH, array( $this, 'network_deactivate' ) );
 
 			if ( is_multisite() ) {
 
 				add_action( 'wpmu_new_blog', array( $this, 'wpmu_new_blog' ), 10, 6 );
-
 				add_action( 'wpmu_activate_blog', array( $this, 'wpmu_activate_blog' ), 10, 5 );
 			}
 		}
@@ -79,10 +77,7 @@ if ( ! class_exists( 'WpssoUmRegister' ) ) {
 
 			if ( is_multisite() && $sitewide ) {
 
-				global $wpdb;
-
-				$db_query = 'SELECT blog_id FROM ' . $wpdb->blogs;
-				$blog_ids = $wpdb->get_col( $db_query );
+				$blog_ids = get_sites( array( 'fields' => 'ids', 'number' => 0 ) );
 
 				foreach ( $blog_ids as $blog_id ) {
 
@@ -93,9 +88,7 @@ if ( ! class_exists( 'WpssoUmRegister' ) ) {
 					restore_current_blog();
 				}
 
-			} else {
-				call_user_func_array( $method, array( $args ) );
-			}
+			} else call_user_func_array( $method, array( $args ) );
 		}
 
 		private function activate_plugin() {
